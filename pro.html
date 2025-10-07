@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="pro.css">
+  <link rel="stylesheet" href="bootstrap.css.map">
+  <link rel="stylesheet" href="bootstrap.min.css.map">
+  <title>طبيبي المساعد</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: #f5f8fa;
+      margin: 0;
+      padding: 0;
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, #2d89ef, #3fa9f5);-->
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      border-radius: 0 0 30px 30px;
+    }
+    header h1 { margin: 0; font-size: 2.2rem; }
+    header p { margin-top: 10px; opacity: 0.9; }
+
+    nav {
+      background: #2d89ef;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 5px 15px;
+      font-weight: bold;
+    }
+    nav a:hover { text-decoration: underline;
+    color:black;
+    }
+
+    .container { max-width: 900px; margin: auto; padding: 20px; }
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      margin: 20px 0;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    h2 { color: #2d89ef; margin-top: 0; }
+    ul { padding-right: 20px; }
+
+    .emergency {
+      text-align: center;
+      margin: 30px 0;
+    }
+    .btn {
+      display: inline-block;
+      margin: 10px;
+      background: #e74c3c;
+      color: white;
+      padding: 12px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .btn:hover { opacity: 0.85; }
+    .btn.blue { background: #3498db; }
+
+    footer {
+      text-align: center;
+      background: #2d89ef;
+      color: white;
+      padding: 15px;
+      margin-top: 40px;
+      border-radius: 20px 20px 0 0;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>طبيبي المساعد</h1>
+  <p>دليل مبسط للإسعافات الأولية</p>
+</header>
+
+<nav>
+  <a href="#wounds">الجروح</a>
+  <a href="#burns">الحروق</a>
+  <a href="#fractures">الكسور</a>
+  <a href="#poison">التسمم</a>
+  <a href="#choking">الاختناق</a>
+   <a href="#fainting">الاغماء</a>
+  <a href="#Heatstroke">ضربة شمس</a>
+   <a href="#Electric Shock">صدمة كهربائية</a>
+    <a href="#Nosebleed">نزيف الانف</a>
+     <a href="#Snake bite">لدغة ثعبان</a>
+  <a href="#emergency">الطوارئ</a>
+</nav>
+
+<div class="container">
+  <div class="search-input">
+    <input type="text" id="searchBar" placeholder="ابحث عن حالة..." onkeyup="searchCases()" class="search-input">
+  </div>
+  
+  <div class="card" id="wounds">
+    <h2>🩹 الجروح</h2>
+    <ul>
+      <li>تنظيف الجرح بماء نظيف.</li>
+      <li>إيقاف النزيف بالضغط بقطعة قماش نظيفة.</li>
+      <li>تغطية الجرح بضماد معقم.</li>
+    </ul>
+        <video autoplay controls src="img\الجروح.mp4" height="300px" width="400px" class="video"></video>
+  </div>
+
+  <div class="card" id="burns">
+    <h2>🔥 الحروق</h2>
+    <ul>
+      <li>تبريد مكان الحرق بماء جارٍ بارد (10 دقائق).</li>
+      <li>تجنب وضع مواد دهنية مثل الزيت أو معجون الأسنان.</li>
+      <li>تغطية الحرق بقطعة شاش نظيفة.</li>
+    </ul>
+        <video autoplay controls src="img\الحروق.mp4" height="300px" width="400px" class="video"></video>
+  </div>
+
+  <div class="card" id="fractures">
+    <h2>🦴 الكسور</h2>
+    <ul>
+      <li>تثبيت الطرف المصاب وعدم تحريكه.</li>
+      <li>استخدام جبيرة مؤقتة إن أمكن.</li>
+      <li>طلب المساعدة الطبية فورًا.</li>
+    </ul>
+     <video autoplay controls src="img\الكسور.mp4" height="300px" width="400px" class="video"></video>
+  </div>
+
+  <div class="card" id="poison">
+    <h2>☠ التسمم</h2>
+    <ul>
+      <li>الاتصال بالإسعاف فورًا.</li>
+      <li>عدم محاولة التقيؤ إلا إذا طلب الطبيب ذلك.</li>
+      <li>إعطاء المصاب ماء فقط إذا كان واعيًا.</li>
+    </ul>
+                <video autoplay controls src="img\التسمم.mp4" height="300px" width="400px" class="video"></video>
+  </div>
+
+  <div class="card" id="choking">
+    <h2>😮‍💨 الاختناق</h2>
+    <ul>
+      <li>شجع المصاب على السعال بقوة.</li>
+      <li>إذا لم ينجح، قم بإجراء ضغطات البطن (مناورة هيمليك).</li>
+      <li>اتصل بالإسعاف إذا استمر الاختناق.</li>
+    </ul>
+      <video autoplay controls src="img\الاختناق.mp4" height="300px" width="400px" class="video"></video>
+  </div>
+
+    <div class="card" id="fainting">
+  <h2>😵الإغماء</h2>
+    <ul>
+      <li> تأكد من سلامة الشخص
+
+حطه على الأرض في مكان آمن.
+
+ارفع رجليه شوية (حوالي 30 سم) عشان الدم يوصل للمخ.
+
+     </li>
+      <li> تأكد من التنفس
+
+لو بيتنفس طبيعي → سيبه مستلقي وافتَح هدومه الضيقة.
+
+لو مش بيتنفس → اطلب الإسعاف فورًا وابدأ إنعاش قلبي رئوي (CPR) لو تعرف.
+    </li>
+      <li>اطلب المساعدة الطبية
+
+لو فاق بسرعة، خليه يرتاح وميدخلش في مجهود
+
+لو ما فاقش في دقايق قليلة → اتصل بالإسعاف فورًا
+      </li>
+    </ul>
+           <video autoplay controls src="img\الاغماء.mp4" height="300px" width="400px" class="video"></video>
+  </div>
+
+
+    <div class="card" id="Heatstroke">
+    <h2>🌡ضربة شمس</h2>
+    <ul>
+      <li>نقل المصاب لمكان مظلل أو بارد</li>
+      <li>حط كمادات مياه باردة على الرأس والجسم.</li>
+      <li>لو فقد وعيه أو سخونة عالية جدًا → اتصل بالإسعاف.</li>
+    </ul>
+       <video autoplay controls src="img\ضربة شمس.mp4" height="300px" width="400px" class="video"></video>
+  </div>
+
+
+    <div class="card" id="Electric Shock">
+    <h2> ⚡صدمة كهربائية</h2>
+    <ul>
+      <li>افصل مصدر الكهرباء أولًا قبل لمس المصاب</li>
+      <li>تأكد من التنفس والنبض</li>
+      <li>اتصل بالإسعاف فورًا.</li>
+    </ul>
+    
+  <video autoplay controls src="img\صمة كهربائية.mp4" height="300px" width="400px" class="video"></video>
+  </div>
+
+
+    <div class="card" id="Nosebleed">
+    <h2> 🤕
+نزيف الانف</h2>
+    <ul>
+      <li>خلي المصاب يقعد وينحني لقدام شويه (مش لورا)</li>
+      <li> اضغط على طرف الأنف 10 دقائق</li>
+      <li> النزيف استمر أكثر من 20 دقيقة → توجه للطبيب</li>
+    </ul>
+        <video autoplay controls src="img\نزيف الانف.mp4" height="300px" width="400px" class="video"></video>
+  </div>
+
+
+    <div class="card" id="Snake bite">
+    <h2>🐍 لدغة ثعبان</h2>
+    <ul>
+      <li>هدّي المصاب وخليه ما يتحركش كتير</li>
+      <li>اربط فوق مكان اللدغة ربطه خفيفة لتقليل انتشار السم</li>
+      <li>متحاولش تمص السم بفمك.
+
+انقل المصاب لأقرب مستشفى فورًا</li>
+    </ul>
+      <video autoplay controls src="img\لدغة ثعبان.mp4" height="300px" width="400px" class="video"></video>
+  </div>
+
+
+  <div class="card emergency" id="emergency">
+    <h2>🚨 الطوارئ</h2>
+    <p>في الحالات الخطيرة اتصل بالإسعاف أو توجه لأقرب مركز طبي فورًا:</p>
+    <a class="btn" href="tel:123">📞 الاتصال بالإسعاف</a>
+    <a class="btn blue" href="https://www.google.com/maps/search/مركز+طبي+قريب" target="_blank">🗺 أقرب مركز طبي</a>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2025 طبيبي المساعد - كل الحقوق محفوظة</p>
+</footer>
+<scripy src="bootstrap.css"></script>
+</body>
+</html>

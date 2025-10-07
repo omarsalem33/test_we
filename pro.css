@@ -1,0 +1,29 @@
+#burn{
+    display:flex;
+    margin:20px;
+    padding:20px;
+    width:100%;
+    justify-content:center;
+    align-items:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+#burn video{
+    width:40%
+}
+
+.search-input {
+    width: 100%;
+    padding: 10px;
+    font-size: 18px;
+    margin-bottom: 20px;
+    border-color: #0056b3;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: border-color 0.3s ease;
+}
+.video{
+    display:flex;
+    border-radius:20px;
+}
